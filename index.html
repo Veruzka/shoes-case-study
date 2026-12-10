@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twinkle Toes · Music Shoes Case Study</title>
+  <meta name="claude:search" content="A case study told as thirteen scrolling slides about clip-on sensor shoes that answer movement with playful sounds, made for screen-free creative play for kids and adults. It covers research, bodystorming, Wizard of Oz tests, experience design, fabrication, the final prototype, user testing, AI in the design process and reflection. Cream slides with bold condensed coloured titles, photos, renders and photo and video placeholders. Similar to a design portfolio project page or a slide deck.">
+  <meta name="description" content="Screen-free creative play and exploration through your body. A tangible interface case study in 13 pages.">
+  <meta property="og:title" content="Twinkle Toes · Music Shoes Case Study">
+  <meta property="og:description" content="Screen-free creative play and exploration through your body.">
+  <meta property="og:image" content="assets/video/poster-loop.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%235235E8%22/%3E%3Cellipse cx=%2216%22 cy=%2220%22 rx=%2210%22 ry=%225%22 fill=%22%23FF7A45%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#page-2">Skip the cover</a>
+
+  <header class="topbar">
+    <a class="brand" href="#page-1">Twinkle Toes <span>· Music Shoes</span></a>
+    <p class="counter" aria-live="polite"><span id="current">01</span> / <span id="total">13</span></p>
+  </header>
+
+  <nav class="index" aria-label="Case study pages"><ol id="index-list"></ol></nav>
+
+  <main id="pages">
+
+    <!-- ============ 01 COVER ============ -->
+    <section class="page" data-title="Twinkle Toes" style="--c:#5235E8">
+      <div class="slide"><div class="s cover">
+        <div class="cover-text">
+          <p class="eyebrow">Tangible User Interfaces · UC Berkeley MDes · Fall 2026</p>
+          <h1>Twinkle<br>Toes.</h1>
+          <p class="lede">Clip-on shoe instruments for screen-free creative play. Every move gets a sound, and every sound invites a new move.</p>
+          <p class="movewords"><span style="--m:#5235E8">Sway.</span> <span style="--m:#1F4FE0">Step.</span> <span style="--m:#0E9384">Lift.</span> <span style="--m:#E0287A">Jump.</span> <span style="--m:#D9A20B">Kick.</span> <span style="--m:#1C1B22">Spin.</span></p>
+          <dl class="meta">
+            <div><dt>My role</dt><dd>Design engineer: fabrication, experience flow, sound-to-movement coding</dd></div>
+            <div><dt>For</dt><dd>Kids 5 to 9, and anyone who wants to play</dd></div>
+            <div><dt>Team</dt><dd>2 designers, 1 design engineer (me), 2 researchers</dd></div>
+            <div><dt>Tools</dt><dd>ESP32, Fusion, Python, Hi3D, Meshy, Claude Code, Figma</dd></div>
+          </dl>
+        </div>
+        <figure class="cover-media">
+          <video autoplay muted loop playsinline poster="assets/video/poster-loop.jpg" aria-label="Animated poster: six moves, six people">
+            <source src="assets/video/poster-loop.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div></div>
+    </section>
+
+    <!-- ============ 02 BRIEF ============ -->
+    <section class="page" data-title="The Brief" style="--c:#1F4FE0">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>The brief.</h2><p class="part"><b>Team</b> Research and framing, together</p></header>
+        <div class="media">
+          <div class="card brief">
+            <p class="quote">Creative play and exploration through your body.</p>
+            <p class="who">For kids 5 to 9, and for grown-ups who sit too much</p>
+            <p class="team"><b>Team</b> Cassius Palacio, Elizabeth Wang, Kimney Nguyen, Veruzka Oropeza, Vinay Thorat · Prof. Kimiko Ryokai, NWMEDIA C262</p>
+          </div>
+          <ol class="card timeline">
+            <li style="--m:#5235E8"><b>Sep</b>Research</li>
+            <li style="--m:#1F4FE0"><b>Oct 29</b>Bodystorm</li>
+            <li style="--m:#0E9384"><b>Nov</b>Wizard of Oz tests</li>
+            <li style="--m:#E0287A"><b>Nov</b>Experience flow</li>
+            <li style="--m:#D9A20B"><b>Nov to Dec</b>Fabrication</li>
+            <li style="--m:#1C1B22"><b>Dec</b>Showcase + tests</li>
+          </ol>
+        </div>
+        <div class="text">
+          <div><h3>Play without a screen</h3>
+            <p>Kids spend more and more play time on screens. We wanted shoes that make moving your body the game: free, silly, unplanned movement that builds confidence. Adults were part of it too. Being sedentary is a real problem, and we wanted grown-ups to reconnect with their inner child.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>The shoes are not the toy. Your body is. The shoes just answer back.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 03 FINDING WHIMSY ============ -->
+    <section class="page" data-title="Finding Whimsy" style="--c:#0E9384">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Finding whimsy.</h2><p class="part"><b>My part</b> Inspiration and design direction</p></header>
+        <div class="media">
+          <figure style="--f:2"><img src="assets/img/moodboard.webp" alt="Inspiration board of whimsical, otherworldly costumes and objects" loading="lazy"><figcaption>Whimsical, otherworldly references</figcaption></figure>
+          <figure style="--f:0.75"><img src="assets/img/bread-shoes.webp" alt="AI concept image of shoes made of bread" loading="lazy"><figcaption>Bread shoes</figcaption></figure>
+        </div>
+        <div class="text">
+          <div><h3>Shoes that don’t make sense</h3>
+            <p>To get people moving in unexpected ways, I looked for references that felt whimsical and otherworldly. The bread shoes became my north star. My assumption: if you put on something that doesn’t make sense as a shoe, you’re instantly ready for an unexpected experience.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>A strange object gives people permission to play before anything happens.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 04 BODYSTORM ============ -->
+    <section class="page" data-title="Bodystorming" style="--c:#E0287A">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Bodystorming.</h2><p class="part"><b>Team</b> Acted out and synthesised together</p></header>
+        <div class="media">
+          <figure><img src="assets/img/pose-kick.webp" alt="A teammate kicks, with pose tracking lines drawn over the photo" loading="lazy"><figcaption>Kick</figcaption></figure>
+          <figure><img src="assets/img/pose-circle.webp" alt="Three teammates crouch in a circle holding hands, pose tracked" loading="lazy"><figcaption>Circle</figcaption></figure>
+          <figure><img src="assets/img/pose-hop.webp" alt="A teammate hops sideways, pose tracked" loading="lazy"><figcaption>Hop</figcaption></figure>
+          <div class="ph" data-media="teamWorking" style="--f:1.6"></div>
+        </div>
+        <div class="text">
+          <div><h3>28 gestures on a campus plaza</h3>
+            <p>We acted out how shoes could play: stomps, kicks, circles, mirroring. We mapped every gesture from expected to whimsical and from ambient to active, then ran the clips through MediaPipe pose tracking to turn them into pictograms we could compare.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>It gave the team a shared vocabulary of moves to design sounds for.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 05 WIZARD OF OZ 1 ============ -->
+    <section class="page" data-title="Wizard of Oz, Round 1" style="--c:#5235E8">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Faking it first.</h2><p class="part"><b>My part</b> Designed and built the soundboard</p></header>
+        <div class="media">
+          <figure style="--f:1.7"><img src="assets/img/soundboard.webp" alt="Soundboard app: rows of sound worlds, columns of moves" loading="lazy" class="fit"><figcaption>Soundboard · 4 worlds × 7 moves · 116 sounds</figcaption></figure>
+          <div class="card next">
+            <h4>Questions it left us with</h4>
+            <ul>
+              <li style="--m:#5235E8">How do you know the experience has begun?</li>
+              <li style="--m:#1F4FE0">How does it build up as you explore?</li>
+              <li style="--m:#0E9384">What does achieving something feel like?</li>
+              <li style="--m:#E0287A">What loop makes you come back for more?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="text">
+          <div><h3>A Wizard of Oz test, before any device</h3>
+            <p>We had no hardware yet, so I designed a soundboard with sounds mapped to specific moves and played them by hand while two teammates moved. They wanted to play, and we saw glimpses of imaginary worlds. But it felt like a device that makes sounds, and not much more.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>Sounds alone are a toy. We needed an experience with a beginning, a build-up and a payoff.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 06 WIZARD OF OZ 2 ============ -->
+    <section class="page" data-title="Wizard of Oz, Round 2" style="--c:#E0287A">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Playing with a kid.</h2><p class="part"><b>My part</b> Ran the test and wrote the findings</p></header>
+        <div class="media">
+          <div class="card list" style="--m:#0E9384">
+            <h4>What sparked play</h4>
+            <ul>
+              <li>High, whimsical sounds caught his attention. Low ones barely did.</li>
+              <li>Music got him moving and jumping.</li>
+              <li>Sparks of pretend: a sound “calling” him into a trance, a pose that made him think of flying.</li>
+              <li>A question mark sparked curiosity. Jungle sounds were scary.</li>
+            </ul>
+          </div>
+          <div class="card list" style="--m:#E0287A">
+            <h4>What was missing</h4>
+            <ul>
+              <li>Repetitive sounds got annoying. They need to change as you go.</li>
+              <li>No build-up, no rhythm, no pattern to follow.</li>
+              <li>No interactive loop: bored after about 10 minutes.</li>
+              <li>Outside, kids already move freely. What are we adding?</li>
+            </ul>
+          </div>
+          <div class="card list dark" style="--m:#FF7A45">
+            <h4>What we tried next</h4>
+            <ul>
+              <li>Music plus whimsical sounds, layered together.</li>
+              <li>Distinct, precise sounds for each move.</li>
+              <li>Visual prompts that suggest new moves.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="text">
+          <div><h3>A playground test, with a parent’s OK</h3>
+            <p>I took the soundboard outside with one child and played sounds to match his moves. His favourites were the “stand together” start beat and the music jump. After five minutes he took over the keyboard himself, pressing sounds together and repeating one to the beat.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>He kept inventing until the sounds stopped answering. The loop was the missing piece.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 07 EXPERIENCE FLOW ============ -->
+    <section class="page" data-title="Designing the Experience" style="--c:#1F4FE0">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Designing the experience.</h2><p class="part"><b>My part</b> Led the experience flow, start to finish</p></header>
+        <div class="media">
+          <figure style="--f:0.8"><img src="assets/img/whiteboard.webp" alt="Whiteboard mapping the full experience flow" loading="lazy"><figcaption>Experience flow</figcaption></figure>
+          <table class="card moves" style="--f:1.5">
+            <tbody>
+              <tr style="--m:#5235E8"><th>Start</th><td>A background song adds a layer every 8 s, nudging you to move.</td></tr>
+              <tr style="--m:#FF7A45"><th>First move</th><td>A BIG sound. Did I do that? Let me try again.</td></tr>
+              <tr style="--m:#1F4FE0"><th>Step</th><td>Next note in the scale. Keep stepping, climb the melody.</td></tr>
+              <tr style="--m:#0E9384"><th>Lift</th><td>A piano note that stretches into a long, wavy sound while your leg stays up.</td></tr>
+              <tr style="--m:#E0287A"><th>Jump</th><td>Chord and thump.</td></tr>
+              <tr style="--m:#D9A20B"><th>Kick</th><td>A kick drum.</td></tr>
+              <tr style="--m:#1C1B22"><th>Spin</th><td>A scale, one note every 20°.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="text">
+          <div><h3>Sound that nudges you to move</h3>
+            <p>I pulled our test data, findings and team brainstorm into one flow from beginning to end. It filled the gaps from testing and got the team aligned on what to build. Movement sounds reward a move. Manipulators reshape a sound so you keep moving in new, creative ways.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>The first big surprise starts the exploring. Changing sounds keep it going.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 08 MAKING THE SHOE ============ -->
+    <section class="page" data-title="Making the Shoe" style="--c:#E0287A">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Making the shoe.</h2><p class="part"><b>My part</b> Shoe and final clip-on design</p></header>
+        <div class="media">
+          <div class="grid6" style="--f:3">
+            <figure><img src="assets/img/concept-color.webp" alt="Colourful concept sneaker with bubble sole and heel strap" loading="lazy"><figcaption>Concept</figcaption></figure>
+            <figure><img src="assets/img/concept-white.webp" alt="White perforated bubble-sole shoe as a 3D model" loading="lazy"><figcaption>3D model</figcaption></figure>
+            <figure><img src="assets/img/shoe-v7j.webp" alt="Render of the final bubble shoe model with shaped holes and strap slots" loading="lazy"><figcaption>v7j, ready to print</figcaption></figure>
+            <div class="ph" data-media="photoPrint"></div>
+            <div class="ph" data-media="photoFirstDevice"></div>
+            <div class="ph" data-media="photoOther"></div>
+          </div>
+          <div class="ph" data-media="wearing"></div>
+        </div>
+        <div class="text">
+          <div><h3>A bubble sole, then a pivot</h3>
+            <p>Thinking of the bread shoes, I designed a sole of bubbles and shaped holes that could be filled with colour and finished fast. I compared AI 3D tools, then refined the model in Python and Fusion. We needed four shoes and each print took too long, so we pivoted to a small clip-on: a simple first version by Cash, then my final design.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>Time decided the form. The whimsy moved from the shoe to the clip-on.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 09 SENSING & CLIP-ON ============ -->
+    <section class="page" data-title="Sensing" style="--c:#0E9384">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Sensing every move.</h2><p class="part"><b>My part</b> Rainbow and cloud clip-on design</p></header>
+        <div class="media">
+          <figure style="--f:0.45"><img src="assets/img/fsr.webp" alt="Round pressure sensor" loading="lazy" class="fit"><figcaption>Pressure (dropped)</figcaption></figure>
+          <figure><img src="assets/img/breadboard-2.webp" alt="Sensor circuit on a breadboard" loading="lazy"><figcaption>Gyro + ESP32</figcaption></figure>
+          <figure><img src="assets/img/clip-front.webp" alt="Clip-on rainbow arch with a cloud at its foot, 6 cm wide and tall" loading="lazy"><figcaption>Rainbow clip-on</figcaption></figure>
+          <figure><img src="assets/img/clip-exploded.webp" alt="Exploded view of the clip-on peg and hole pivot" loading="lazy"><figcaption>Rotating cloud</figcaption></figure>
+        </div>
+        <div class="text">
+          <div><h3>From pressure to light</h3>
+            <p>The pressure sensor was too unstable, so we swapped it for a time-of-flight sensor that caught the same moves reliably. With a gyro and an ESP32 XIAO, each clip-on sends moves over Bluetooth. I designed a rainbow arch that clips onto the electronics box. Its cloud hides the sensor, keeps the wires inside, and rotates to fit different foot sizes, shoes and foot shapes.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>Whimsy can do real work: the cloud hides the sensor and makes it adjustable.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 10 FINAL PROTOTYPE ============ -->
+    <section class="page" data-title="Final Prototype" style="--c:#FF7A45">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>The final prototype.</h2><p class="part"><b>My part</b> Design and 3D model</p></header>
+        <div class="media">
+          <div class="ph" data-media="photoFinal"></div>
+          <div class="ph" data-media="photoWearing"></div>
+          <figure><img src="assets/img/clip-side.webp" alt="3D render of the rainbow clip-on with its cloud" loading="lazy"><figcaption>3D render</figcaption></figure>
+        </div>
+        <div class="text">
+          <div><h3>Clip it on and play</h3>
+            <p>The final clip-on works on any shoe. Put it on, hear the background song start, and move. No screen, no instructions, no app to open. The rainbow and cloud keep the strange, playful feeling of the bread shoes in something we could print in time.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>Small enough to make, odd enough to make you curious.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 11 TESTING ============ -->
+    <section class="page" data-title="Testing With People" style="--c:#D9A20B">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Testing with people.</h2><p class="part"><b>My part</b> Testing and observation</p></header>
+        <div class="media">
+          <div class="ph" data-media="peopleUsing" style="--f:1.5"></div>
+          <div class="card quotes">
+            <blockquote style="--m:#5235E8">He played for so long he was sweating, and kept exploring new moves.</blockquote>
+            <blockquote style="--m:#E0287A">“The lagging hurts the experience because I wanted to move and have it react to my exact moves.”</blockquote>
+            <blockquote style="--m:#0E9384">“I like that you can just put it on and use it.”</blockquote>
+            <blockquote style="--m:#D9A20B">Feet up felt a bit embarrassing. Some worried about breaking it.</blockquote>
+          </div>
+        </div>
+        <div class="text">
+          <div><h3>Grown-ups played like kids</h3>
+            <p>At our first showcase at Berkeley, adults let go and played. In a test with six players on Dec 8, people kept inventing moves, asked for dance steps like the cha cha, lit up when the dancer’s pose triggered, and loved the chord progressions. Lag and missed fast moves broke the spell.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>Latency is a design problem. When the sound lags, the play stops.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 12 AI AS MATERIAL ============ -->
+    <section class="page" data-title="AI in the Process" style="--c:#5235E8">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>AI as a design material.</h2><p class="part"><b>My part</b> How I worked across the project</p></header>
+        <div class="media ai">
+          <div class="card" style="--m:#5235E8"><h4>Compare</h4><p>Tested Meshy, Hi3D and others on organic shapes, picked one, and gave it my parameters, context and inspiration.</p></div>
+          <div class="card" style="--m:#1F4FE0"><h4>Refine</h4><p>Took the STL into Claude to add shaped holes, wire channels, a sensor pocket and a custom insole in code.</p></div>
+          <div class="card" style="--m:#0E9384"><h4>Agents</h4><p>Designed agents that make artifacts in my style, and that code and test against a plan.</p></div>
+          <div class="card" style="--m:#E0287A"><h4>Map</h4><p>Coded every sound-to-move mapping in parts, one movement at a time, testing each.</p></div>
+          <div class="card" style="--m:#D9A20B"><h4>Debug</h4><p>Detection kept failing. I recorded each move, studied the data with AI, fixed it, then mapped sounds to how moves really read.</p></div>
+          <div class="card limits" style="--m:#1C1B22"><h4>Where it fell short</h4><p>3D tools made holes as dents, squashed the back of shapes, and ignored long prompts. Small steps and code fixed it.</p></div>
+        </div>
+        <div class="text">
+          <div><h3>More than prompting</h3>
+            <p>I didn’t just prompt AI, I design with it. I set up agents with plans and tests, compared tools before trusting one, and used recorded movement data so AI and I could understand a problem together before fixing it.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>AI is fastest when I bring the design judgment, the data and a plan.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ============ 13 REFLECTION ============ -->
+    <section class="page" data-title="Reflection" style="--c:#FF7A45">
+      <div class="slide"><div class="s">
+        <header class="head"><h2>Reflection.</h2><p class="part"><b>Status</b> More testing in progress, Dec 2026</p></header>
+        <div class="media">
+          <div class="card story" style="--f:1.35">
+            <h4>The moment</h4>
+            <p>One player kept going until he went for a jump spin and sent the electronics flying. He was worried he’d broken it. I told him: I love that you just did that. You went for it, you jumped, you played. Thank you for that moment.</p>
+            <p class="small">Seeing that joy on people’s faces is what keeps me going as a designer.</p>
+          </div>
+          <div class="card next">
+            <h4>What’s next</h4>
+            <ul>
+              <li style="--m:#5235E8">A second player, to exchange sounds and compose together.</li>
+              <li style="--m:#0E9384">A touch sensor, so two players swap sounds by touching shoes.</li>
+              <li style="--m:#E0287A">Deciding together when to reset.</li>
+              <li style="--m:#D9A20B">More ways into collaborative play.</li>
+            </ul>
+          </div>
+          <!-- EDIT: replace this box with your final conclusions after the last round of testing -->
+          <div class="ph ph-text" style="--f:0.8">
+            <p class="ph-label">Final conclusions</p>
+            <p>Coming after the final round of testing and feedback.</p>
+          </div>
+        </div>
+        <div class="text">
+          <div><h3>The hardest part was the experience</h3>
+            <p>Building the device was hard, with many moving parts. Harder still was iterating on the interaction until it truly enabled creative play and movement. That took research, brainstorming, failures and a lot of testing.</p></div>
+          <aside class="take"><p class="tl">Takeaway</p><p>The hardware makes it work. The experience makes people play.</p></aside>
+        </div>
+      </div></div>
+    </section>
+
+  </main>
+
+  <footer class="end">
+    <p>End of case study</p>
+    <a href="#page-1" class="back">Back to the start ↑</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
