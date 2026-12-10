@@ -193,6 +193,7 @@ table.moves td { font-size: 1.05em; line-height: 1.35; }
 .ph-text p:last-child { font-size: 1.3em; max-width: 30em; }
 .ph.filled { border: 0; background: #111; padding: 0; }
 .ph.filled video, .ph.filled iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.ph.filled.contain video { object-fit: contain; }
 .ph.filled button { all: unset; cursor: pointer; position: absolute; inset: 0; display: grid; place-items: center; background: #111 center / cover no-repeat; }
 .ph.filled button:focus-visible { outline: 3px solid var(--c); outline-offset: -3px; }
 
@@ -229,6 +230,7 @@ table.moves td { font-size: 1.05em; line-height: 1.35; }
   .media > figure, .media > .ph { aspect-ratio: 4 / 3; }
   .media > .card, .media > table, .media > .ph-text, .media > figure:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
   .media > .ph-text { aspect-ratio: auto; }
+  .media > .ph.wide { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
   .media.ai { grid-template-columns: 1fr; grid-template-rows: none; }
   .grid6 { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; grid-template-rows: none; }
   .grid6 > * { aspect-ratio: 4 / 3; }
