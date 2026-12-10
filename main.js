@@ -16,7 +16,7 @@ const MEDIA = {
   wearing:          { type: "photo", label: "Me wearing the prototype", image: "assets/img/me-wearing-1.webp" },
   // page 8, Making the shoe (second row of photos)
   photoPrint:       { type: "photo", label: "Printed shoe", image: "" },
-  photoFirstDevice: { type: "photo", label: "First clip-on (Cash)", image: "" },
+  photoFirstDevice: { type: "photo", label: "First clip-on (Cash)", image: "assets/img/first-clip-on.webp" },
   photoOther:       { type: "photo", label: "Another prototype", image: "" },
   // page 10, Final prototype
   printing:         { type: "video", label: "3D printing the clip-on", video: "assets/video/3d-printing.mp4", youtubeId: "", poster: "assets/video/3d-printing.webp" },
